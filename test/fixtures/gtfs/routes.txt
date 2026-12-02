@@ -1,0 +1,13 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color
+4-12,KD,12,PLOMBIERES <> Parc de la Colombiere,3,005CA9
+4-18,KD,18,LONGVIC Carmélites <> Darcy,3,005CA9
+4-30,KD,30,HAUTEVILLE <> DARCY,3,F08050
+4-40,KD,40,Toison d'Or <> Republique,3,F08050
+4-83,KD,83,Navette personnel,3,000000
+4-CITY,KD,CITY,République <> Monge Cité de la gastronomie,3,E63312
+4-CO,KD,CO,Fontaine d'Ouche <> Marmuzots,3,00B1EB
+4-L3,KD,L3,Fontaine d'Ouche <> Epirey Capnord,3,EA619F
+4-L6,KD,L6,LONGVIC <> Toison d'Or,3,EA619F
+4-L9,KD,L9,Toison d'Or <> Monge Cité de la gastronomie,3,EA619F
+4-T1,KD,T1,DIJON Gare <> QUETIGNY Centre La Parenthèse,0,AB0672
+4-T2,KD,T2,CHENOVE Centre <> DIJON Valmy,0,AB0672

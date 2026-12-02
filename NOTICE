@@ -1,0 +1,17 @@
+Gladys Divia Dijon integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of DiviaMobilités, the public transport of Dijon Métropole
+(operated by Keolis Dijon), published on
+https://transport.data.gouv.fr/datasets/gtfs-diviamobilites
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source:
+DiviaMobilités, Dijon Métropole. The widgets show the source (Divia) and the
+time of each reading. The files under test/fixtures are extracts of these
+data, kept under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+DiviaMobilités, Keolis Dijon or Dijon Métropole.
